@@ -1,7 +1,7 @@
 const inp = document.querySelector("#inp");
 let timer;
 const searchQuery = (event) => {
-    if ((event === null || event === void 0 ? void 0 : event.value) === "")
+    if ((event === null || event === void 0 ? void 0 : event.value.trim()) === "")
         return;
     clearTimeout(timer);
     timer = setTimeout(() => {

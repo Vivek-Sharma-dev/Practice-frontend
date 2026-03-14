@@ -1,8 +1,8 @@
 const inp = document.querySelector<HTMLInputElement>("#inp");
 
-let timer: number;
+let timer: number | undefined;
 const searchQuery = (event: HTMLInputElement) => {
-  if (event?.value === "") return;
+  if (event?.value.trim() === "") return;
   clearTimeout(timer);
   timer = setTimeout(() => {
     console.log(event?.value);
